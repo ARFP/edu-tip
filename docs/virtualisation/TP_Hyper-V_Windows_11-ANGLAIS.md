@@ -115,5 +115,3 @@ Faites ces 3 contrôles simples :
 * **Le réseau** fonctionne : ouvrez le navigateur et vérifiez l'accès demandé par votre formateur.
 
 ---
-
-Souhaitez-vous que l'on ajoute une mini-fiche de dépannage pour les blocages fréquents (par exemple l'installation sans compte Microsoft ou le clavier mal reconnu) ?

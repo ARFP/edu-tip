@@ -245,7 +245,6 @@ Montrez également au formateur que vous savez démarrer et arrêter la machine 
 | La machine `Windows11-TP` existe dans Hyper-V. | ☐ |
 | Elle utilise la génération 2. | ☐ |
 | Elle dispose de 4096 Mo de RAM et d'un disque d'au moins 64 Go. | ☐ |
-| Le démarrage sécurisé et le TPM virtuel sont activés. | ☐ |
 | Windows 11 démarre et affiche son Bureau. | ☐ |
 | Le fichier `test-vm.txt` est créé et peut être rouvert. | ☐ |
 | La machine virtuelle est arrêtée correctement. | ☐ |
@@ -261,4 +260,3 @@ Vous avez créé un ordinateur virtuel, configuré ses ressources, installé Win
 - [Microsoft Learn : choisir la génération d'une machine virtuelle](https://learn.microsoft.com/fr-fr/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v)
 - [Microsoft : télécharger Windows 11](https://www.microsoft.com/fr-fr/software-download/windows11)
 
-*Note formateur : préparer l'ISO et le réseau à l'avance. Prévoir une validation après chaque étape pour accompagner les apprenants qui ont besoin de davantage de temps.*
